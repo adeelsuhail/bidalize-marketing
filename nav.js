@@ -46,8 +46,8 @@
   document.head.appendChild(css)
 
   var bar = document.createElement('div')
-  bar.className = 'bdl-strip'; bar.setAttribute('role', 'region'); bar.setAttribute('aria-label', 'Tester programme')
-  bar.innerHTML = 'Testers wanted: 45 days free, up to 20 organisations. <a href="/testers">See the terms &rarr;</a>' +
+  bar.className = 'bdl-strip'; bar.setAttribute('role', 'region'); bar.setAttribute('aria-label', 'Free trial')
+  bar.innerHTML = 'Try Bidalize free for 45 days: 30 requests, no card. <a href="/testers">See details &rarr;</a>' +
     '<button type="button" aria-label="Close this message">&times;</button>'
   bar.querySelector('button').addEventListener('click', function () {
     try { localStorage.setItem(KEY, String(Date.now())) } catch (e) { /* closes for this page view only */ }
