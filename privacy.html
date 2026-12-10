@@ -89,8 +89,8 @@
   <div class="wrap">
     <div class="eyebrow">Legal</div>
     <h1>Privacy Policy</h1>
-    <div class="updated">Last updated: 8 December 2026</div>
-    <div class="notice"><b>In short:</b> Bidalize has two modules — Sourcing, for requesting and comparing supplier quotes, and Supplier Check, for checking suppliers against public tax registers. We collect the minimum we need to run your account and the service, we never sell your data, and you can ask us to access or delete it at any time. This policy explains the detail required under UK data protection law.</div>
+    <div class="updated">Last updated: 10 December 2026</div>
+    <div class="notice"><b>In short:</b> Bidalize has three modules — Sourcing, for requesting and comparing supplier quotes; Supplier Check, for checking suppliers against public tax registers; and Material master (beta), for cleaning up an ERP material master. We collect the minimum we need to run your account and the service, we never sell your data, and you can ask us to access or delete it at any time. This policy explains the detail required under UK data protection law.</div>
   </div>
 </header>
 
@@ -159,9 +159,11 @@
     <div class="tscroll"><table>
       <tr><th>Provider</th><th>Purpose</th></tr>
       <tr><td>Supabase</td><td>Database and authentication hosting</td></tr>
-      <tr><td>Vercel</td><td>Website and application hosting</td></tr>
-      <tr><td>Google (Gemini, Cloud Vision)</td><td>AI reading of uploaded documents and photos</td></tr>
-      <tr><td>Anthropic (Claude)</td><td>AI reading of requisitions, requirement checks, calculations</td></tr>
+      <tr><td>Railway</td><td>Hosting of the Material master module (EU region)</td></tr>
+      <tr><td>Vercel</td><td>Website and application hosting, and cookieless visit statistics for this website (page, country, device type; no cookies and no individual profile)</td></tr>
+      <tr><td>Google (Gemini, Cloud Vision)</td><td>AI reading of uploaded documents and photos, and a reader of the item descriptions in Material master</td></tr>
+      <tr><td>Anthropic (Claude)</td><td>AI reading of requisitions, requirement checks, calculations, and the main reader of the item descriptions in Material master</td></tr>
+      <tr><td>OpenAI</td><td>A second reader of the item descriptions in Material master</td></tr>
       <tr><td>Paddle</td><td>Payment processing (Merchant of Record), emails about failed payments, and one reminder email after an unfinished checkout</td></tr>
       <tr><td>Resend</td><td>Transactional email delivery, and receiving quotes suppliers email to a request</td></tr>
       <tr><td>Google Workspace</td><td>Our business email, including the emails we send to business contacts</td></tr>
@@ -225,5 +227,6 @@
 
 <script src="/nav.js" defer></script>
 <script src="/consent.js" defer></script>
+<script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>
