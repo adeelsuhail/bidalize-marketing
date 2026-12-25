@@ -39,10 +39,10 @@
     b.style.cssText = 'position:fixed;left:16px;right:16px;bottom:16px;z-index:50;max-width:560px;margin:0 auto;background:#fff;color:#14171f;' +
       'border:1px solid #e4e6ec;border-radius:12px;box-shadow:0 18px 50px -20px rgba(20,23,31,.35);padding:16px 18px;font:14px/1.5 Inter,system-ui,sans-serif'
     b.innerHTML = '<div style="margin-bottom:10px">May we use Google Ads cookies? They only tell us which of our ads lead to a sign-up. ' +
-      'No other tracking, and nothing is set if you say no. <a href="/cookies" style="color:#1b3a8c">Cookie policy</a></div>' +
+      'No other tracking, and nothing is set if you say no. <a href="/cookies" style="color:#6B46F0">Cookie policy</a></div>' +
       '<div style="display:flex;gap:8px;flex-wrap:wrap">' +
-      '<button type="button" data-v="granted" style="padding:8px 16px;border-radius:8px;border:none;background:#1b3a8c;color:#fff;font:inherit;font-weight:600;cursor:pointer">Accept</button>' +
-      '<button type="button" data-v="denied" style="padding:8px 16px;border-radius:8px;border:1px solid #e4e6ec;background:#fff;color:#1b3a8c;font:inherit;font-weight:600;cursor:pointer">No thanks</button></div>'
+      '<button type="button" data-v="granted" style="padding:8px 16px;border-radius:8px;border:none;background:#6B46F0;color:#fff;font:inherit;font-weight:600;cursor:pointer">Accept</button>' +
+      '<button type="button" data-v="denied" style="padding:8px 16px;border-radius:8px;border:1px solid #e4e6ec;background:#fff;color:#6B46F0;font:inherit;font-weight:600;cursor:pointer">No thanks</button></div>'
     b.addEventListener('click', function (e) {
       var v = e.target && e.target.getAttribute && e.target.getAttribute('data-v')
       if (!v) return

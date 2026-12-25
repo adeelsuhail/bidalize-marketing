@@ -37,10 +37,10 @@
 
   var css = document.createElement('style')
   css.textContent =
-    '.bdl-strip{position:relative;background:#1b3a8c;color:#fff;font:500 13.5px/1.45 Inter,system-ui,sans-serif;text-align:center;padding:9px 44px}' +
+    '.bdl-strip{position:relative;background:#6B46F0;color:#fff;font:500 13.5px/1.45 Inter,system-ui,sans-serif;text-align:center;padding:9px 44px}' +
     '.bdl-strip a{color:#fff;text-decoration:underline;text-underline-offset:2px;font-weight:600;white-space:nowrap}' +
     '.bdl-strip button{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:30px;height:30px;border:0;border-radius:6px;' +
-    'background:transparent;color:#c3cdea;font-size:20px;line-height:1;cursor:pointer}' +
+    'background:transparent;color:#C5D0DC;font-size:20px;line-height:1;cursor:pointer}' +
     '.bdl-strip button:hover{background:rgba(255,255,255,.12);color:#fff}' +
     '@media(max-width:560px){.bdl-strip{font-size:13px;padding:8px 40px 8px 14px;text-align:left}}'
   document.head.appendChild(css)
